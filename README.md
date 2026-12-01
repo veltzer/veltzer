@@ -57,7 +57,7 @@ Various profiles of mine
 
 It seems like I'm one of the leading github commiters from Israel -> [top GitHub users in Israel](https://veltzer.org/gh-stats/)
 
-[![GitHub stats](https://github-readme-stats.vercel.app/api?username=veltzer)](https://github.com/anuraghazra/github-readme-stats)
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=veltzer)
 
 <!-- The next link is number of views of my profile -->
 
