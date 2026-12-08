@@ -29,6 +29,10 @@ src_dirs = ["scripts"]
 [processor.checker.rumdl]
 src_files = ["README.md"]
 
+# spell-check the Markdown that rumdl lints (accepted words: .zspell-words)
+[processor.checker.zspell]
+src_files = ["README.md"]
+
 # lint the TOML files of the repo with taplo
 [processor.checker.taplo]
 src_files = [".ruff.toml", ".rumdl.toml", "pyproject.toml", "rsconstruct.toml"]
